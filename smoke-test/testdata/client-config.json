@@ -1,0 +1,6 @@
+{
+	"configured": true,
+	"serviceUrl": "__SERVICE_URL__",
+	"user": "smoke",
+	"token": "__TOKEN__"
+}
