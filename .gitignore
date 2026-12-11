@@ -8,3 +8,4 @@ public/bundle.js*
 server.json
 clients.json
 debug.log
+smoke-test/.work/

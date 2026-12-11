@@ -59,7 +59,7 @@ export async function acmeLoadOrCreateCertificates(certDir: string, baseDomain: 
             keyData = await fs.readFile(keyFile, "utf8");
         }
         catch (err) {
-            throw new Error("Certificate file or key missing");
+            throw new Error("Certificate file or key missing", { cause: err });
         }
 
         const cert = new X509Certificate(certData);
@@ -99,7 +99,7 @@ export async function acmeLoadOrCreateCertificates(certDir: string, baseDomain: 
             return prevCertResult = result;
         }
         catch (err) {
-            throw new Error("Failed to create certificates using ACME: " + (err as Error).message);
+            throw new Error("Failed to create certificates using ACME: " + (err as Error).message, { cause: err });
         }
     }
 }
@@ -113,7 +113,7 @@ export async function acmeGetCertificateInfo(certDir: string, baseDomain: string
             certData = await fs.readFile(certFile, "utf8");
         }
         catch (err) {
-            throw new Error("Certificate file or key missing");
+            throw new Error("Certificate file or key missing", { cause: err });
         }
 
         const cert = new X509Certificate(certData);

@@ -104,7 +104,7 @@ export async function loadConfig(configFile?: string): Promise<TunnelServiceConf
         return config;
     }
     catch (err) {
-        throw new Error("Failed to load server config: " + err);
+        throw new Error("Failed to load server config: " + err, { cause: err });
     }
 }
 
@@ -127,7 +127,7 @@ export async function loadClientConfig(configFile?: string): Promise<TunnelClien
         return cc;
     }
     catch (err) {
-        throw new Error("Failed to load client config: " + err);
+        throw new Error("Failed to load client config: " + err, { cause: err });
     }
 }
 

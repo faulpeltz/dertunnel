@@ -1,5 +1,9 @@
 # DerTunnel Changelog
 
+## 0.7.23
+- Upgrade deps
+- Add smok test harness
+
 ## 0.7.22
 - Upgrade deps
 
