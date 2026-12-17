@@ -1,4 +1,4 @@
-FROM node:lts-slim
+FROM node:24-trixie-slim
 WORKDIR /dertunnel
 
 COPY ./public/* public/
